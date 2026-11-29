@@ -1,15 +1,15 @@
-# 🌾KomeCore
+<img src="assets/komecore-banner.svg" height=200>
 
-Clean, scalable backend service engineered for modern e-commerce platforms in Go.
-
-<img src="assets/placeholder.png" height=300>
+---
 
 [![Go Version](https://img.shields.io/badge/Go-1.25+-00ADD8?style=flat&logo=go)](https://go.dev)
 [![Router](https://img.shields.io/badge/Router-Chi%20v5-blue)](https://github.com/go-chi/chi)
 [![Database](https://img.shields.io/badge/Databases-PostgreSQL%20|%20SQL%20Server-4169E1?logo=postgresql)](https://www.postgresql.org)
 [![Payments](https://img.shields.io/badge/Payments-Midtrans%20Core%20API-002f6c)](https://midtrans.com)
 
-Discover the engineering behind KomeCore in the **[Developer Architecture Tutorial](docs/DEVELOPER_TUTORIAL.md)** and the **[Commerce System Design Matrix](docs/ARCHITECTURE.md)**
+Clean, scalable backend service engineered for modern e-commerce platforms in Go. Built with **Clean Architecture** and **Domain-Driven Design (DDD)** principles, it provides a lean, framework-agnostic core capable of managing complete commerce lifecycles—from authentication and multi-shop catalog management to checkout, dynamic pricing, automated payment reconciliation, and fulfillment.
+
+Discover the engineering behind `KomeCore` in the **[Developer Architecture Tutorial](docs/DEVELOPER_TUTORIAL.md)** and the **[Commerce System Design Matrix](docs/ARCHITECTURE.md)**
 
 ---
 
@@ -19,7 +19,7 @@ Below is a high-level overview of the system architecture:
 
 ![KomeCore Architecture Pattern](assets/architecture.jpg)
 
-Patterns implemented in KomeCore:
+Patterns implemented in `KomeCore`:
 
 * **Modular Monolith Architecture**
 * **Hexagonal Architecture (Ports & Adapters)**
