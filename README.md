@@ -7,9 +7,7 @@
 [![Database](https://img.shields.io/badge/Databases-PostgreSQL%20|%20SQL%20Server-4169E1?logo=postgresql)](https://www.postgresql.org)
 [![Payments](https://img.shields.io/badge/Payments-Midtrans%20Core%20API-002f6c)](https://midtrans.com)
 
-Clean, scalable backend service engineered for modern e-commerce platforms in Go.
-
-`KomeCore` is a clean, scalable backend service engineered for modern e-commerce platforms. Built with **Clean Architecture** and **Domain-Driven Design (DDD)** principles, it provides a lean, framework-agnostic core capable of managing complete commerce lifecycles—from authentication and multi-shop catalog management to checkout, dynamic pricing, automated payment reconciliation, and fulfillment.
+Clean, scalable backend service engineered for modern e-commerce platforms in Go. Built with **Clean Architecture** and **Domain-Driven Design (DDD)** principles, it provides a lean, framework-agnostic core capable of managing complete commerce lifecycles—from authentication and multi-shop catalog management to checkout, dynamic pricing, automated payment reconciliation, and fulfillment.
 
 Discover the engineering behind `KomeCore` in the **[Developer Architecture Tutorial](docs/DEVELOPER_TUTORIAL.md)** and the **[Commerce System Design Matrix](docs/ARCHITECTURE.md)**
 
